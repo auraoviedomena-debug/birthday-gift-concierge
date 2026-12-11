@@ -1,0 +1,12 @@
+# Copy to terraform.tfvars (gitignored) and set your sandbox GCP project ID.
+project_id        = "your-sandbox-gcp-project-id"
+region            = "us-central1"
+service_name      = "birthday-gift-concierge"
+fast_model        = "gemini-4-hydrogen"
+balanced_model    = "gemini-4-neon"
+reasoning_model   = "gemini-4-carbon"
+embedding_model   = "gemini-embedding-001"
+min_lead_days     = 30
+default_budget_usd = 150
+enable_cloud_dlp  = true
+github_repository = "your-github-username/birthday-gift-concierge"
